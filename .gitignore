@@ -1,0 +1,6 @@
+out/
+tmp/
+node_modules/
+*.log
+transcripts.tar.gz
+.makefun-tmp/

@@ -1,0 +1,102 @@
+// Playable Reality Weavers. Each class has its own starting deck, signature
+// resource and ability; the combat engine reads these definitions directly.
+export const CLASSES = [
+  {
+    id: 'pyreborn',
+    name: 'The Pyreborn',
+    title: 'Weaver of Ash and Vigil',
+    elements: ['fire', 'blood'],
+    maxHp: 68,
+    description: 'A warrior whose heart is a furnace. Trade health for tempo, stack Burn, and detonate the whole battlefield.',
+    playstyle: 'Aggressive damage, Burn propagation, health sacrifice, explosive resonances.',
+    strengths: 'Fast clear, strong multi-target damage, snowballs with Burn.',
+    weaknesses: 'Punishes careless health loss; needs a plan for long fights.',
+    palette: ['#ff6a3d', '#ff4d6d', '#ffd98a'],
+    symbol: 'M12 2c2 4-2 6 0 9 1.5-1 2-3 2-5 3 3 5 6 5 10a7 7 0 1 1-14 0c0-4 3-7 4-10 0 2 .5 4 2 5 2-3-2-5 1-9z',
+    ability: {
+      id: 'blazingHeart',
+      name: 'Blazing Heart',
+      cost: 3,
+      max: 6,
+      desc: 'Gain 1 Ember whenever you play a Fire or Blood card (max 6). Spend 3 Embers to deal 8 damage to ALL enemies and apply 2 Burn.',
+      short: 'Ember',
+    },
+    startingDeck: ['pyre_ember_strike', 'pyre_ember_strike', 'pyre_ember_strike', 'pyre_cinder_guard', 'pyre_cinder_guard', 'pyre_blood_pact', 'pyre_ashen_cleave', 'pyre_molten_heart', 'pyre_scorch', 'pyre_bloodletting', 'pyre_inferno_blade', 'pyre_phoenix_fang'],
+  },
+  {
+    id: 'frostwarden',
+    name: 'The Frostwarden',
+    title: 'Keeper of the Last Winter',
+    elements: ['frost', 'holy'],
+    maxHp: 76,
+    description: 'A sentinel of crystalline patience. Build Block, freeze key threats, and turn every defence into a counterattack.',
+    playstyle: 'Defensive control, Freeze, persistent protection, retaliation.',
+    strengths: 'Extremely durable, controls enemy tempo, excellent against bosses.',
+    weaknesses: 'Slower kills; must manage limited offensive windows.',
+    palette: ['#7fd8ff', '#ffd98a', '#c9f2ff'],
+    symbol: 'M12 2v20M3.5 7l17 10M20.5 7l-17 10M12 2l-2.5 3M12 2l2.5 3M12 22l-2.5-3M12 22l2.5-3',
+    ability: {
+      id: 'absoluteZero',
+      name: 'Absolute Zero',
+      cost: 4,
+      max: 8,
+      desc: 'Gain 1 Frost Charge whenever you gain Block or play a Frost card (max 8). Spend 4 Charges to Freeze ALL enemies and gain 8 Block.',
+      short: 'Frost',
+    },
+    startingDeck: ['fro_frost_shard', 'fro_frost_shard', 'fro_frost_shard', 'fro_glacier_guard', 'fro_glacier_guard', 'fro_purify', 'fro_cold_snap', 'fro_ward_of_dawn', 'fro_frozen_aegis', 'fro_judgment', 'fro_ice_mirror', 'fro_hymn'],
+  },
+  {
+    id: 'voidarchitect',
+    name: 'The Void Architect',
+    title: 'Drafter of Impossible Rooms',
+    elements: ['void', 'arcane'],
+    maxHp: 62,
+    description: 'A cosmic engineer who treats reality as a rough draft. Manipulate energy, duplicate cards, and bend the Echo Chain.',
+    playstyle: 'Card duplication, energy manipulation, Reality Rewrite, powerful chains.',
+    strengths: 'Explosive turns, deep combo potential, excellent card selection.',
+    weaknesses: 'Fragile; a badly ordered turn can leave no defence.',
+    palette: ['#b18cff', '#5eead4', '#e3d4ff'],
+    symbol: 'M12 2l7 5v10l-7 5-7-5V7zM12 7l-3 5 3 5 3-5z',
+    ability: {
+      id: 'realityRewrite',
+      name: 'Reality Rewrite',
+      cost: 2,
+      max: 6,
+      desc: 'Gain 1 Insight whenever you play a Void or Arcane card (max 6). Spend 2 Insight to replay your last card at no cost; the replay Exhausts and cannot be rewritten again.',
+      short: 'Insight',
+    },
+    startingDeck: ['voi_void_bolt', 'voi_void_bolt', 'voi_void_bolt', 'voi_warp', 'voi_unravel', 'voi_mirror_sigil', 'voi_phase_step', 'voi_entropy', 'voi_astral_pulse', 'voi_collapse', 'voi_rift_ward', 'voi_null_lance'],
+  },
+  {
+    id: 'wildroot',
+    name: 'The Wildroot',
+    title: 'Gardener of the Living Storm',
+    elements: ['nature', 'storm'],
+    maxHp: 70,
+    description: 'A living grove that fights with roots, spores and lightning. Grow summons, layer Poison, and outlast the realms.',
+    playstyle: 'Living summons, Poison, Regeneration, distributed control.',
+    strengths: 'Great sustain, scaling companions, strong area coverage.',
+    weaknesses: 'Needs time to grow; summons demand lane awareness.',
+    palette: ['#6ee7a0', '#ffe066', '#c5ffd9'],
+    symbol: 'M12 22V9M12 9C7 9 4 6 4 2c4 0 8 3 8 7zM12 13c5 0 8-3 8-7-4 0-8 3-8 7z',
+    ability: {
+      id: 'ancientAwakening',
+      name: 'Ancient Awakening',
+      cost: 3,
+      max: 6,
+      desc: 'Gain 1 Growth whenever you play a Nature or Storm card or summon (max 6). Spend 3 Growth to summon or empower a Spirit (HP and Attack equal 3 + Growth).',
+      short: 'Growth',
+    },
+    startingDeck: ['wil_thorn_lash', 'wil_thorn_lash', 'wil_thorn_lash', 'wil_barkskin', 'wil_sprout', 'wil_gale_bolt', 'wil_photosynthesis', 'wil_toxic_bloom', 'wil_storm_seed', 'wil_root_snare', 'wil_verdant_surge', 'wil_venom_spore'],
+  },
+];
+
+export const CLASS_BY_ID = new Map(CLASSES.map((c) => [c.id, c]));
+
+export const DIFFICULTIES = [
+  { id: 'woven', name: 'Woven', desc: 'The realms as they are. A fair first journey.', enemyHp: 1, enemyDamage: 1, healing: 1, gold: 1, extraElite: 0 },
+  { id: 'frayed', name: 'Frayed', desc: 'Reality is thinner here: tougher enemies, scarcer mercy.', enemyHp: 1.2, enemyDamage: 1.15, healing: 0.85, gold: 0.9, extraElite: 1 },
+  { id: 'shattered', name: 'Shattered', desc: 'For weavers who have already broken the world once.', enemyHp: 1.4, enemyDamage: 1.3, healing: 0.7, gold: 0.85, extraElite: 2 },
+];
+
+export const DIFFICULTY_BY_ID = new Map(DIFFICULTIES.map((d) => [d.id, d]));

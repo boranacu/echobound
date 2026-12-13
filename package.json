@@ -1,0 +1,12 @@
+{
+  "name": "echobound-the-shattered-realms",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Echobound: The Shattered Realms - an original offline roguelike deckbuilder for the desktop browser.",
+  "scripts": {
+    "serve": "node serve.ts",
+    "hand-in": "node main.ts"
+  }
+}
