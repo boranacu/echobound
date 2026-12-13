@@ -1,6 +1,12 @@
 # ECHOBOUND: THE SHATTERED REALMS
 
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/boranacu/echobound/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/boranacu/echobound/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+
 *Every card remembers. Every choice fractures reality.*
+
+Bounty page: <https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600>
 
 An original roguelike deckbuilder for the desktop browser. You are a Reality Weaver crossing four broken realms, building a living deck, chaining elemental Echoes into Resonances, evolving and fusing cards, and finally facing the Unwritten God.
 
